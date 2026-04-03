@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  annotations:
+    app.01cloud.io/dns_provider: cloudflare
+    app.01cloud.io/dns_base: example.com
+    app.01cloud.io/dns_target: app-lb.example.net
+    app.01cloud.io/dns_type: CNAME
+  labels:
+    app.kubernetes.io/name: 01cloud-dns-controller-demo
+  name: dns-demo

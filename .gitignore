@@ -1,0 +1,32 @@
+# Environment files
+.env
+.env.*
+!.env.sample
+
+# IDE/editor
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+
+# Go build artifacts
+bin/
+dist/
+build/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Coverage / profiling
+coverage.out
+*.coverprofile
+cpu.prof
+mem.prof
+
+# Dependency/vendor (optional)
+vendor/
