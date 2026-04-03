@@ -99,4 +99,3 @@ Please do not report vulnerabilities publicly. See [SECURITY.md](SECURITY.md) fo
 This project is currently licensed under Apache License 2.0. See [LICENSE](LICENSE).
 
 ---
-
