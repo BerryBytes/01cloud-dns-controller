@@ -1,4 +1,4 @@
-# 01cloud DNS Controller
+# 01Cloud DNS Controller
 
 [![Build](https://img.shields.io/github/actions/workflow/status/OWNER/REPO/main.yaml?branch=main&label=build)](https://github.com/OWNER/REPO/actions)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
