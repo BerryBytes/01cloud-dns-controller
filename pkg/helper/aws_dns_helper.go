@@ -29,7 +29,7 @@ func (dnsClient *AwsDnsClient) CreateAwsClient() {
 		Credentials: credentials.NewStaticCredentials(os.Getenv("AWS_ACCESS_KEY_ID"), os.Getenv("AWS_SECRET_ACCESS_KEY"), ""),
 	})
 	if err != nil {
-		logrus.Error("Could not create dns Client: %v", err)
+		logrus.Errorf("Could not create dns Client: %v", err)
 	}
 	dnsClient.AwsDnsService = route53.New(ses)
 }
